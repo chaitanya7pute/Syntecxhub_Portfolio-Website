@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chaitanya Satpute | Professional Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">CRS<span>...</span></a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <nav class="nav-links" id="navLinks">
+                <a href="#home" class="nav-item active">Home</a>
+                <a href="#projects" class="nav-item">Projects</a>
+                <a href="#skills" class="nav-item">Skills</a>
+                <a href="#contact" class="nav-item">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO SECTION: Name integrated in big prominent words -->
+        <section id="home" class="hero-section">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <!-- New structured intro wrapper -->
+                    <div class="hero-name-wrapper">
+                        <span class="hero-hi">Hi, I am</span>
+                        <h2 class="hero-name-primary">Chaitanya Ravindra Satpute<span>.</span></h2>
+                    </div>
+                    
+                    <h1 class="hero-title">Building Intelligent Applications & Strong <span>Backend Architectures</span></h1>
+                    <p class="hero-description">
+                        Pursuing a BCS at Deogiri College with a strong foundation in Data Structures & Algorithms (DSA), Java Development, and hands-on experience building Machine Learning pipelines and Full-stack solutions.
+                    </p>
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary">View My Work</a>
+                        <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                    </div>
+                </div>
+                
+                <!-- Ultra-Modern Hexagonal/Glow Profile Frame -->
+                <div class="hero-image-wrapper">
+                    <div class="profile-glow-ring"></div>
+                    <img src="profile.jpg" alt="Chaitanya Ravindra Satpute" class="profile-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="profile-avatar-placeholder" style="display: none;">CRS</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION: Divided into Flagships & Organized Secondary Grid -->
+        <section id="projects" class="projects-section">
+            <div class="section-header">
+                <h2 class="section-title">Flagship Projects</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <!-- Primary Highlight Cards -->
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="card-image-placeholder">
+                        <div class="placeholder-icon">🧠</div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-tags">
+                            <span class="tag">Java Swing</span>
+                            <span class="tag">MySQL</span>
+                        </div>
+                        <h3 class="card-title">Quiz Application</h3>
+                        <p class="card-text">
+                            A desktop application developed using Java Swing and MySQL, featuring a responsive user interface built on solid object-oriented programming (OOP) principles.
+                        </p>
+                        <a href="https://github.com/chaitanya7pute/Quiz-App" target="_blank" class="card-link">Analyze Source Code →</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="card-image-placeholder">
+                        <div class="placeholder-icon">📝</div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">Scikit-Learn</span>
+                            <span class="tag">Pandas</span>
+                        </div>
+                        <h3 class="card-title">Spam Email Classifier</h3>
+                        <p class="card-text">
+                            An NLP text classification pipeline developed during my Codec Technologies internship, achieving ~90% accuracy in detecting spam emails.
+                        </p>
+                        <a href="https://github.com/chaitanya7pute/Spam-Email-Classifier" target="_blank" class="card-link">Analyze Source Code →</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="card-image-placeholder">
+                        <div class="placeholder-icon">📊</div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-tags">
+                            <span class="tag">Java</span>
+                            <span class="tag">DSA Concepts</span>
+                        </div>
+                        <h3 class="card-title">CRUD Console Architecture</h3>
+                        <p class="card-text">
+                            A task management program implementing Create, Read, Update, and Delete operations in Java to reinforce backend logic and efficient memory structures.
+                        </p>
+                        <a href="https://github.com/chaitanya7pute/Persistent-CRUD-Application" target="_blank" class="card-link">Analyze Source Code →</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SECONDARY ARCHIVE: Dynamically Housing Remaining 13 Projects -->
+            <div class="archive-header-wrapper">
+                <h3 class="archive-section-title">Engineering Repositories & Utilities</h3>
+                <p class="archive-section-subtitle">A collection of systems, algorithm trackers, and interactive utilities</p>
+            </div>
+
+            <div class="secondary-projects-grid">
+                <!-- 1. Deep Learning -->
+                <div class="mini-project-card">
+                    <div class="mini-card-header">
+                        <span class="mini-icon">🔢</span>
+                        <span class="mini-tag">TensorFlow</span>
+                    </div>
+                    <h4 class="mini-card-title">Handwritten Digit Recognizer</h4>
+                    <p class="mini-card-text">Built a deep learning model using Python & TensorFlow achieving 95% accuracy on MNIST dataset.</p>
+                    <a href="https://github.com/chaitanya7pute" target="_blank" class="mini-link">View Repository ↗</a>
+                </div>
+
+                <!-- 2. Web Scraping -->
+                <div class="mini-project-card">
+                    <div class="mini-card-header">
+                        <span class="mini-icon">🕸️</span>
+                        <span class="mini-tag">Python</span>
+                    </div>
+                    <h4 class="mini-card-title">Interactive Web Scraping Tool</h4>
+                    <p class="mini-card-text">Created a Python program to fetch, parse, and present website data interactively from targeted web nodes.</p>
+                    <a href="https://github.com/chaitanya7pute" target="_blank" class="mini-link">View Repository ↗</a>
+                </div>
+
+                <!-- 3. MERN -->
+                <div class="mini-project-card">
+                    <div class="mini-card-header">
+                        <span class="mini-icon">🌐</span>
+                        <span class="mini-tag">MERN Stack</span>
+                    </div>
+                    <h4 class="mini-card-title">MERN Full-Stack Application</h4>
+                    <p class="mini-card-text">A full-stack application architected with React, Node.js, Express, and MongoDB for dynamic data handling.</p>
+                    <a href="https://github.com/chaitanya7pute" target="_blank" class="mini-link">View Repository ↗</a>
+                </div>
+
+                <!-- 4. Security System -->
+                <div class="mini-project-card">
+                    <div class="mini-card-header">
+                        <span class="mini-icon">🔑</span>
+                        <span class="mini-tag">Java Swing</span>
+                    </div>
+                    <h4 class="mini-card-title">Secure Login System</h4>
+                    <p class="mini-card-text">An authentication management interface built with styled layout panels and secure text-verification validation.</p>
+                    <a href="https://github.com/chaitanya7pute" target="_blank" class="mini-link">View Repository ↗</a>
+                </div>
+
+                <!-- 5. Vulnerability Tool -->
+                <div class="mini-project-card">
+                    <div class="mini-card-header">
+                        <span class="mini-icon">🛡️</span>
+                        <span class="mini-tag">Python</span>
+                    </div>
+                    <h4 class="mini-card-title">Vulnerability Scanner</h4>
+                    <p class="mini-card-text">A security testing utility designed to inspect web architectures for common script flaws and routing gaps.</p>
+                    <a href="https://github.com/chaitanya7pute" target="_blank" class="mini-link">View Repository ↗</a>
+                </div>
+
+                <!-- 6. Password Analyzer -->
+                <div class="mini-project-card">
+                    <div class="mini-card-header">
+                        <span class="mini-icon">🔒</span>
+                        <span class="mini-tag">Regex Logic</span>
+                    </div>
+                    <h4 class="mini-card-title">Password Strength Analyzer</h4>
+                    <p class="mini-card-text">Evaluates string complexity metrics in real-time utilizing regular expressions rulesets.</p>
+                    <a href="https://github.com/chaitanya7pute" target="_blank" class="mini-link">View Repository ↗</a>
+                </div>
+
+                <!-- 7. ML Model Alternate -->
+                <div class="mini-project-card">
+                    <div class="mini-card-header">
+                        <span class="mini-icon">📥</span>
+                        <span class="mini-tag">Scikit-Learn</span>
+                    </div>
+                    <h4 class="mini-card-title">Email Detection Model</h4>
+                    <p class="mini-card-text">A distinct supervised machine learning setup to categorize email datasets into safe or spam classes.</p>
+                    <a href="https://github.com/chaitanya7pute" target="_blank" class="mini-link">View Repository ↗</a>
+                </div>
+
+                <!-- 8. Task Manager -->
+                <div class="mini-project-card">
+                    <div class="mini-card-header">
+                        <span class="mini-icon">📅</span>
+                        <span class="mini-tag">Java</span>
+                    </div>
+                    <h4 class="mini-card-title">Task Manager App</h4>
+                    <p class="mini-card-text">Simple CRUD-based task scheduling layout program prioritizing runtime execution efficiency.</p>
+                    <a href="https://github.com/chaitanya7pute" target="_blank" class="mini-link">View Repository ↗</a>
+                </div>
+
+                <!-- 9. Alternate Quiz -->
+                <div class="mini-project-card">
+                    <div class="mini-card-header">
+                        <span class="mini-icon">✏️</span>
+                        <span class="mini-tag">Java Logic</span>
+                    </div>
+                    <h4 class="mini-card-title">General Quiz Engine</h4>
+                    <p class="mini-card-text">A console-driven testing framework built to present multi-choice evaluation problems sequentially.</p>
+                    <a href="https://github.com/chaitanya7pute" target="_blank" class="mini-link">View Repository ↗</a>
+                </div>
+
+                <!-- 10. UI App -->
+                <div class="mini-project-card">
+                    <div class="mini-card-header">
+                        <span class="mini-icon">🌡️</span>
+                        <span class="mini-tag">Swing UI</span>
+                    </div>
+                    <h4 class="mini-card-title">Temperature Converter</h4>
+                    <p class="mini-card-text">A multi-scale (Celsius, Fahrenheit, Kelvin) calculation engine wrapped in an abstract window grid.</p>
+                    <a href="https://github.com/chaitanya7pute" target="_blank" class="mini-link">View Repository ↗</a>
+                </div>
+
+                <!-- 11. Core Logic Game -->
+                <div class="mini-project-card">
+                    <div class="mini-card-header">
+                        <span class="mini-icon">🎲</span>
+                        <span class="mini-tag">Java Core</span>
+                    </div>
+                    <h4 class="mini-card-title">Guessing Game Engine</h4>
+                    <p class="mini-card-text">A text-based number-guessing logic module managing loops and dynamic target conditional logic flags.</p>
+                    <a href="https://github.com/chaitanya7pute" target="_blank" class="mini-link">View Repository ↗</a>
+                </div>
+
+                <!-- 12. Algorithmic Matrix -->
+                <div class="mini-project-card">
+                    <div class="mini-card-header">
+                        <span class="mini-icon">📐</span>
+                        <span class="mini-tag">Algorithms</span>
+                    </div>
+                    <h4 class="mini-card-title">Number Pattern Generator</h4>
+                    <p class="mini-card-text">An algorithmic generator displaying complex structured geometric mathematical matrices via loop arrays.</p>
+                    <a href="https://github.com/chaitanya7pute" target="_blank" class="mini-link">View Repository ↗</a>
+                </div>
+
+                <!-- 13. Basic UI Toolkit -->
+                <div class="mini-project-card">
+                    <div class="mini-card-header">
+                        <span class="mini-icon">🧮</span>
+                        <span class="mini-tag">Core Logic</span>
+                    </div>
+                    <h4 class="mini-card-title">Arithmetic Calculator</h4>
+                    <p class="mini-card-text">A baseline interactive calculation engine evaluating classic structural mathematical logic commands.</p>
+                    <a href="https://github.com/chaitanya7pute" target="_blank" class="mini-link">View Repository ↗</a>
+                </div>
+
+                <!-- 14. Frontend Layout -->
+                <div class="mini-project-card">
+                    <div class="mini-card-header">
+                        <span class="mini-icon">🖼️</span>
+                        <span class="mini-tag">CSS Flex</span>
+                    </div>
+                    <h4 class="mini-card-title">Image Gallery System</h4>
+                    <p class="mini-card-text">A completely responsive image visualization grid showing advanced animation hover transformations.</p>
+                    <a href="https://github.com/chaitanya7pute" target="_blank" class="mini-link">View Repository ↗</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- TECHNICAL MATRIX SECTION -->
+        <section id="skills" class="skills-section">
+            <div class="section-header">
+                <h2 class="section-title">Technical Matrix</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="skills-container">
+                <div class="skills-category">
+                    <h3>Language & Foundations</h3>
+                    <div class="badge-group">
+                        <span class="badge">Java</span>
+                        <span class="badge">Python</span>
+                        <span class="badge">C/C++</span>
+                        <span class="badge">Data Structures & Algorithms (DSA)</span>
+                    </div>
+                </div>
+
+                <div class="skills-category">
+                    <h3>Web & Database Engineering</h3>
+                    <div class="badge-group">
+                        <span class="badge">HTML & CSS</span>
+                        <span class="badge">JavaScript</span>
+                        <span class="badge">PHP</span>
+                        <span class="badge">SQL</span>
+                    </div>
+                </div>
+
+                <div class="skills-category">
+                    <h3>Frameworks & Developer Tools</h3>
+                    <div class="badge-group">
+                        <span class="badge">Java Swing UI</span>
+                        <span class="badge">GitHub</span>
+                        <span class="badge">Pandas & Scikit-Learn</span>
+                        <span class="badge">Jupyter Notebook</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="contact-section">
+            <div class="contact-card">
+                <h2>Start a Conversation</h2>
+                <p>Looking for Full-stack and backend development tracks where I can apply strong Java, DSA, and analytical logic.</p>
+                <a href="mailto:crsatpute3344@gmail.com" class="contact-email">crsatpute3344@gmail.com</a>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/chaitanya-satpute-1b2701328/" target="_blank">LinkedIn</a>
+                    <a href="https://github.com/chaitanya7pute" target="_blank">GitHub</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer-bar">
+        <p>&copy; 2026 Chaitanya Satpute. All rights reserved. Syntecxhub UI/UX Submission Track.</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
